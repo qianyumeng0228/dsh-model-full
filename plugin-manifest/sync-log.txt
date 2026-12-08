@@ -2243,3 +2243,74 @@
   ~ UPD  pigman18/magpie-marvis-single  2026-12-03T03:19:54Z -> 2026-12-06T11:35:06Z
   ~ UPD  Moonofweisheng/magpie-save-xingchi-100  2026-11-26T10:51:39Z -> 2026-12-06T08:23:17Z
   ~ UPD  moonqianqiu/magpie-strip-harness  2026-11-16T05:17:15Z -> 2026-12-06T08:10:02Z
+[2026-12-08 06:27:13 UTC] cloud sync: total=840 new=25 updated=45
+  + NEW  LuM1G/magpie-agent-backglance
+  + NEW  yxr1995-maker/magpie-emrank-plugin
+  + NEW  Zephyrlux/magpie-device-archive
+  + NEW  nircikt/magpie-ddesign
+  + NEW  nircikt/magpie-aipy
+  + NEW  ch1y1z1/magpie-stepthesis-provider-plugin
+  + NEW  pingmike2/scoutcode-magpie
+  + NEW  aqiu817/magpie-yiaho
+  + NEW  lele183/magpie-colab-cli-plugin
+  + NEW  Juptu/dsh-turn-compaction
+  + NEW  SorenBoot/magpie-plugin-chatflowsai
+  + NEW  SuperQuail/magpie-clash-provider-proxy
+  + NEW  huangguang1999/magpie-account-map
+  + NEW  SorenBoot/magpie-plugin-openminds
+  + NEW  DarlingCY/magpie-task-board
+  + NEW  nircikt/magpie-phanthycode
+  + NEW  dsvab/magpie-plugin-xin-om
+  + NEW  SorenBoot/magpie-plugin-omniai
+  + NEW  likou123/magpie-portal-hub
+  + NEW  Johorion/magpie-tokeny
+  + NEW  Rikka06/magpie-colab-qwen4
+  + NEW  nircikt/magpie-duckai
+  + NEW  5244DragonLin/magpie-joyclaw
+  + NEW  perryzhangpr/magpie-urlpick
+  + NEW  pigman18/magpie-marvis
+  ~ UPD  DIYgod/RSSHub  2026-12-07T01:05:15Z -> 2026-12-08T05:51:04Z
+  ~ UPD  ZiChuanLan/agent-purge  2026-12-07T01:09:59Z -> 2026-12-08T05:41:55Z
+  ~ UPD  httpdone/magpie-aws-quick  2026-12-05T12:13:50Z -> 2026-12-07T13:37:24Z
+  ~ UPD  BUKOWSKIREAL/magpie-gemini-web  2026-12-05T13:12:13Z -> 2026-12-07T07:53:12Z
+  ~ UPD  yang0/magpie-gptfree  2026-12-04T17:20:59Z -> 2026-12-07T09:33:24Z
+  ~ UPD  cdredfox/magpie-hy-translate  2026-12-06T22:52:31Z -> 2026-12-08T04:39:40Z
+  ~ UPD  miaocell/magpie-doubao-work-auth  2026-12-05T08:20:20Z -> 2026-12-08T05:49:11Z
+  ~ UPD  Fish-under-sea/magpie-purge  2026-12-06T14:08:49Z -> 2026-12-07T09:33:00Z
+  ~ UPD  JohnWangggg/magpie-muse-web  2026-12-03T05:21:04Z -> 2026-12-07T07:22:34Z
+  ~ UPD  MYCF711/magpie-marvis  2026-12-02T08:37:08Z -> 2026-12-07T03:08:39Z
+  ~ UPD  jichie/magpie-workbuddy-tasks  2026-12-04T01:11:29Z -> 2026-12-08T00:45:11Z
+  ~ UPD  kingchen95272025/magpie-agent-cursor-bridge-enhanced  2026-12-05T15:26:39Z -> 2026-12-08T05:47:24Z
+  ~ UPD  guotree/magpie-websearch  2026-11-21T15:04:38Z -> 2026-12-07T14:44:45Z
+  ~ UPD  AaronWong1999/ccx  2026-12-04T08:50:49Z -> 2026-12-08T02:18:38Z
+  ~ UPD  ZhaoJun233/agentrouter-magpie-plugin  2026-12-06T09:44:48Z -> 2026-12-07T13:43:39Z
+  ~ UPD  245678000000/magpie-doubaowork-auth  2026-12-06T05:26:24Z -> 2026-12-07T02:23:34Z
+  ~ UPD  duruoxian/webai2api  2026-12-06T07:23:34Z -> 2026-12-07T03:46:59Z
+  ~ UPD  2228293026/magpie-plugin-xingchi  2026-12-06T23:01:27Z -> 2026-12-08T04:45:59Z
+  ~ UPD  MYCF711/magpie-dumate-plus  2026-12-06T15:42:58Z -> 2026-12-07T21:23:33Z
+  ~ UPD  q80480305/xingchi-turn-guard  2026-12-06T17:59:39Z -> 2026-12-07T13:29:16Z
+  ~ UPD  2010384626/Magpie-Fingerprint-Lab  2026-12-05T20:05:30Z -> 2026-12-08T05:13:14Z
+  ~ UPD  FischelChern/sub2api-magpie-plugin  2026-12-02T01:38:26Z -> 2026-12-08T03:53:01Z
+  ~ UPD  baijiu666/magpie-mCloud  2026-12-06T17:47:44Z -> 2026-12-07T08:38:39Z
+  ~ UPD  handsomezhuzhu/MistralVibe2API  2026-11-28T14:11:40Z -> 2026-12-07T11:22:09Z
+  ~ UPD  volcanicll/magpie-deepseek-web-auth  2026-10-30T00:06:24Z -> 2026-12-07T01:53:28Z
+  ~ UPD  DaBinBinah/dia-bridge  2026-12-06T16:42:45Z -> 2026-12-08T00:24:15Z
+  ~ UPD  aqiu817/magpie-amd-cloud  2026-11-11T03:05:29Z -> 2026-12-08T04:52:14Z
+  ~ UPD  xiangyu5230/magpie-chat-turn-limit  2026-12-06T16:50:18Z -> 2026-12-07T13:24:01Z
+  ~ UPD  CenturySee/magpie-codefree-o  2026-11-19T12:00:57Z -> 2026-12-07T08:57:21Z
+  ~ UPD  yizhang-dream/gempt  2026-12-02T16:48:02Z -> 2026-12-07T06:43:58Z
+  ~ UPD  bbingz/scnet-auth  2026-11-18T07:43:16Z -> 2026-12-07T03:23:46Z
+  ~ UPD  zZ783/100milionseek  2026-11-26T00:30:04Z -> 2026-12-07T21:46:14Z
+  ~ UPD  duruoxian/today-magpie-bridge  2026-12-06T06:38:49Z -> 2026-12-07T03:46:57Z
+  ~ UPD  biedongbin/magpie-quota-hud  2026-12-03T08:20:17Z -> 2026-12-07T03:04:29Z
+  ~ UPD  Moonofweisheng/magpie-save-xingchi-100  2026-12-06T08:23:17Z -> 2026-12-08T01:05:27Z
+  ~ UPD  DaBinBinah/DuMate-bridge  2026-12-02T13:20:46Z -> 2026-12-07T08:08:50Z
+  ~ UPD  DaBinBinah/muse-bridge-magpie  2026-11-20T04:26:11Z -> 2026-12-07T08:08:41Z
+  ~ UPD  kkix535/magpie-yuankongai-code  2026-12-06T15:29:59Z -> 2026-12-07T01:41:31Z
+  ~ UPD  futureYYY/codely-magpie-plugin  2026-11-29T13:43:50Z -> 2026-12-08T06:14:55Z
+  ~ UPD  Bitwise-One/magpie-anyrouter-balance  2026-11-18T12:59:26Z -> 2026-12-07T12:02:53Z
+  ~ UPD  anyaoqi/magpie-agent-paseo  2026-10-22T09:44:22Z -> 2026-12-08T03:54:34Z
+  ~ UPD  lyimoexiao/opencode-mobileclaw-auth  2026-11-10T02:15:56Z -> 2026-12-07T08:50:48Z
+  ~ UPD  pigman18/magpie-marvis-single  2026-12-06T11:35:06Z -> 2026-12-07T15:10:49Z
+  ~ UPD  4x25/magpie-provider-eaichat  2026-11-20T08:15:15Z -> 2026-12-08T04:12:41Z
+  ~ UPD  you9you/magpie-middleware-strip-empty-content  2026-11-17T03:03:23Z -> 2026-12-08T05:06:32Z
