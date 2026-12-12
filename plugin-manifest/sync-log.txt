@@ -2502,3 +2502,30 @@
   ~ UPD  postdare/magpie-plugin-xingchi  2026-11-18T04:58:50Z -> 2026-12-11T02:12:39Z
   ~ UPD  kkix535/magpie-yuankongai-code  2026-12-07T01:41:31Z -> 2026-12-10T12:42:01Z
   ~ UPD  441777523/magpie-joyclaw-auth  2026-12-09T02:53:02Z -> 2026-12-10T11:41:38Z
+[2026-12-12 10:07:54 UTC] cloud sync: total=903 new=7 updated=19
+  + NEW  SorenBoot/magpie-plugin-penguingo
+  + NEW  maomaochong-ai/magpie-astravia
+  + NEW  gynb54188/magpie-fanzha
+  + NEW  foamcold/magpie-prompt
+  + NEW  jm866866/magpie-gpt-pool
+  + NEW  hayou2002/magpie-mistral-middleware
+  + NEW  ksmord/magpie-doubao-egg
+  ~ UPD  DIYgod/RSSHub  2026-12-11T09:33:53Z -> 2026-12-12T08:53:08Z
+  ~ UPD  ZiChuanLan/agent-purge  2026-12-11T08:55:24Z -> 2026-12-12T06:20:55Z
+  ~ UPD  mu-zi-lee/magpie-our-free-model  2026-12-11T03:38:38Z -> 2026-12-12T08:41:29Z
+  ~ UPD  httpdone/magpie-aws-quick  2026-12-10T05:33:20Z -> 2026-12-12T09:40:54Z
+  ~ UPD  BUKOWSKIREAL/magpie-gemini-web  2026-12-11T05:45:05Z -> 2026-12-12T09:05:34Z
+  ~ UPD  yang0/magpie-gptfree  2026-12-10T11:03:08Z -> 2026-12-12T06:17:45Z
+  ~ UPD  cdredfox/magpie-hy-translate  2026-12-11T04:43:42Z -> 2026-12-12T08:59:22Z
+  ~ UPD  miaocell/magpie-doubao-work-auth  2026-12-11T03:49:42Z -> 2026-12-11T21:33:24Z
+  ~ UPD  Fish-under-sea/magpie-purge  2026-12-11T08:22:05Z -> 2026-12-12T04:55:35Z
+  ~ UPD  sabercomo/magpie-workbuddy-plus  2026-12-11T06:32:20Z -> 2026-12-11T19:16:43Z
+  ~ UPD  ZhaoJun233/agentrouter-magpie-plugin  2026-12-10T08:43:00Z -> 2026-12-11T11:57:18Z
+  ~ UPD  2228293026/magpie-plugin-xingchi  2026-12-11T06:40:46Z -> 2026-12-12T06:33:09Z
+  ~ UPD  DaBinBinah/croli-bridge  2026-12-11T09:15:33Z -> 2026-12-12T09:22:49Z
+  ~ UPD  codeXz001/magpie-plugin-penguin-go  2026-12-11T07:26:36Z -> 2026-12-12T03:56:28Z
+  ~ UPD  risense-ai/respire-magpie  2026-12-10T06:45:22Z -> 2026-12-12T08:52:37Z
+  ~ UPD  hg552/magpie-armor  2026-12-10T15:58:52Z -> 2026-12-12T06:37:04Z
+  ~ UPD  BeyondTokensGGG/magpie-agent-TianshuHarness  2026-11-23T09:02:51Z -> 2026-12-11T18:10:34Z
+  ~ UPD  mowsxc/magpie-claude-desktop-zh-plus  2026-12-11T07:51:41Z -> 2026-12-11T09:56:22Z
+  ~ UPD  dolacmeo/magpie-mobook-full  2026-11-30T01:49:27Z -> 2026-12-11T15:30:36Z
